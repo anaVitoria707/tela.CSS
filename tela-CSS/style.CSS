@@ -1,0 +1,131 @@
+
+body {
+    background: rgb(244, 246, 255);
+    margin:0;
+}
+
+#navbar {
+    background: #8a36f7;
+    height: 55px;
+    display: flex;
+    align-items: center;
+}
+
+
+.icones {
+    margin-left: 87%;
+    display: flex;
+    align-items: center;
+}
+
+.icones img {
+    width: 25px;
+    height: 25px;
+    margin-left: 16px;
+}
+
+h2 {
+    margin-left: 10%;
+    font-size: 2em;
+}
+
+
+#matricula {
+    margin-left: 8%;
+    padding-top: 2%;
+    padding: 2%;
+    padding-bottom: 1%;
+    border: 2px;
+    border-radius: 12px;
+    background-color: rgb(200, 224, 255);
+    display: block;   
+    width: 70%;
+}
+
+#matricula .recado {
+    color: #1163cd; 
+    font-size: 1.3em;
+}
+
+#matricula p {
+    margin: 0;  
+}
+
+#matricula .link {
+    padding-top: 2%;
+}
+
+#matricula .link a {
+    color: #1163cd;
+}
+
+#cards {
+    margin-left: 8%;
+    display: flex;
+    align-items: flex-start;
+}
+
+#esquerda {
+    margin-top: 2%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 400px;
+}
+
+#esquerda div {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 18px;
+    height: 150px;
+}
+
+#esquerda img {
+    width: 44px;
+    height: 44px;
+}
+
+#esquerda p {
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+#direita {
+    margin-left: 600px;
+    margin-top: -400px;
+    padding: 2%;
+    padding-bottom: 8%;
+    border: 2px;
+    border-radius: 12px;
+    background-color: rgb(136, 188, 255);
+    display: block;   
+    width: 40%;
+}
+
+#direita .frase {
+    color: #fff;
+    margin: 0;
+    font-size: 1.2em;
+    
+}
+
+#direita .central {
+    color:#045aca;
+    margin: 0;
+    font-size: 2.2em;
+}
+
+#direita p {
+    color: #fff;  
+    margin: 0;
+    font-size: 1.2em;
+}
+
+#direita img {
+    position: absolute;
+    margin-left: 280px;
+    margin-top: -180px;
+    opacity: 0.4;
+    width: 300px;
+    height: 300px;
+}
